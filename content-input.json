@@ -1,9 +1,9 @@
 {
   "slides": [
     {
-      "title": "A Cyber Mentor Is Worth $25K",
-      "highlight": "Mentor",
-      "subtitle": "Most people learn the hard way. You don't have to.",
+      "title": "Have You Hit the Security+ Ceiling?",
+      "highlight": "Security+",
+      "subtitle": "CySA+ is the cert most people overlook",
       "bullets": null
     },
     {
@@ -11,11 +11,13 @@
       "highlight": null,
       "subtitle": null,
       "bullets": [
-        "Mentors shortcut 12+ months of wrong turns",
-        "Their network becomes a referral pipeline",
-        "Mentored candidates negotiate 20% more"
+        "Analyst roles want analysts, not entry-level skills",
+        "CySA+ proves you can triage, detect and respond",
+        "Takes 3-4 months if you already have Security+",
+        "Opens SOC Tier 2 and L2 analyst roles",
+        "Average salary bump: $15K+"
       ]
     }
   ],
-  "caption": "Finding the right mentor in cyber changes everything - faster job, better salary, fewer mistakes. Worth more than any cert. #cybersecurity #cybersecuritycareers #mentorship #cypherjobs #community"
+  "caption": "Security+ gets you in the door. CySA+ gets you promoted. If you're stuck at tier 1 or struggling to level up, this is probably why. #cybersecurity #certs #CySA #cybersecuritycareers #cypherjobs"
 }
