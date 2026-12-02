@@ -1,9 +1,9 @@
 {
   "slides": [
     {
-      "title": "Stop Sleeping on Supply Chain Security",
-      "highlight": "Supply Chain",
-      "subtitle": "Attacks tripled. The talent gap is wide open.",
+      "title": "Your Portfolio Beats Your Degree",
+      "highlight": "Portfolio",
+      "subtitle": "Every time. No contest.",
       "bullets": null
     },
     {
@@ -11,12 +11,11 @@
       "highlight": null,
       "subtitle": null,
       "bullets": [
-        "Supply chain attacks up 300% in 3 years",
-        "Less than 2% of cyber pros specialize here",
-        "Roles paying $115K-$145K on average",
-        "No red team background needed to start"
+        "Build labs, document everything",
+        "GitHub shows what certs can't prove",
+        "Hiring managers hire people who build"
       ]
     }
   ],
-  "caption": "The attack vector tripling every year - and barely anyone's positioned for it. That gap is yours. #cybersecurity #supplychainsecurity #cybersecuritycareers #cypherjobs #infosec"
+  "caption": "Hot take - in a cyber interview, one strong portfolio project does more than three certs on your CV. Build things. Show your work. Get hired faster. #cybersecurity #cybersecuritycareers #portfolio #infosec #cypherjobs"
 }
