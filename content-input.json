@@ -1,9 +1,9 @@
 {
   "slides": [
     {
-      "title": "Your Portfolio Beats Your Degree",
-      "highlight": "Portfolio",
-      "subtitle": "Every time. No contest.",
+      "title": "72% of Cyber Jobs Fill Before Posting",
+      "highlight": "72%",
+      "subtitle": "Community is how the hidden market works.",
       "bullets": null
     },
     {
@@ -11,11 +11,11 @@
       "highlight": null,
       "subtitle": null,
       "bullets": [
-        "Build labs, document everything",
-        "GitHub shows what certs can't prove",
-        "Hiring managers hire people who build"
+        "Show up where your people actually are",
+        "Conferences, Discord, LinkedIn - all count",
+        "The referral finds you when you're visible"
       ]
     }
   ],
-  "caption": "Hot take - in a cyber interview, one strong portfolio project does more than three certs on your CV. Build things. Show your work. Get hired faster. #cybersecurity #cybersecuritycareers #portfolio #infosec #cypherjobs"
+  "caption": "Most cyber roles never reach a job board. The candidates filling them were already in the room. Build your community now - before you need it. #cybersecurity #community #networking #cybersecuritycareers #cypherjobs"
 }
