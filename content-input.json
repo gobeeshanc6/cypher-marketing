@@ -1,9 +1,9 @@
 {
   "slides": [
     {
-      "title": "4 Certs That Double Your Cyber Salary",
-      "highlight": "Double",
-      "subtitle": "Most people are chasing the wrong ones",
+      "title": "AI Red Teaming Jobs Jumped 300% Last Year",
+      "highlight": "300%",
+      "subtitle": "And most hiring managers can't find anyone",
       "bullets": null
     },
     {
@@ -11,12 +11,12 @@
       "highlight": null,
       "subtitle": null,
       "bullets": [
-        "CISSP - security managers averaging $120K+",
-        "AWS Security Specialty - cloud roles hitting $140K",
-        "CISM - governance track, solid $110K floor",
-        "OSCP - offensive roles, $105K+ and rising"
+        "Companies pay $110K+ to attack their own AI",
+        "Prompt injection is a real, billable skill",
+        "Zero candidates have 5 years experience",
+        "Get in now - before the market fills up"
       ]
     }
   ],
-  "caption": "Not all certs are created equal. These four consistently show up in the highest-paying cyber roles - and most people are still chasing the wrong ones. Which one is on your list? #cybersecurity #certs #cybersecuritycareers #cypherjobs #infosec"
+  "caption": "AI red teaming is one of the fastest-emerging roles in cyber. Companies need people who think like attackers - but for LLMs. The talent barely exists yet. That gap is yours. #cybersecurity #AIredteaming #LLMsecurity #cybersecuritycareers #cypherjobs"
 }
